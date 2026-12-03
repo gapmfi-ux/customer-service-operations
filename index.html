@@ -1,32 +1,97 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Customer Service | Department Operations</title>
-<link rel="stylesheet" href="assets/css/style.css">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script defer src="assets/js/navigation.js"></script><script defer src="assets/js/app.js"></script></head>
-<body><div class="app-shell">
-<aside class="sidebar" id="sidebar">
-<a class="brand" href="#dashboard"><span class="brand-mark">CS</span><span class="brand-copy"><strong>CUSTOMER SERVICE</strong><small>Department Operations</small></span></a>
-<div class="nav-label">WORKSPACE</div><nav class="main-nav" aria-label="Main navigation">
-<button class="nav-item active" data-page="dashboard"><i>▦</i>Dashboard</button>
-<button class="nav-item" data-page="complaints"><i>▤</i>Customer Complaints</button>
-<button class="nav-item" data-page="dormant"><i>◷</i>Dormant Accounts</button>
-<button class="nav-item" data-page="sales"><i>◎</i>Sales Plan</button>
-<button class="nav-item" data-page="reports"><i>▥</i>Reports</button>
-<button class="nav-item" data-page="settings"><i>⚙</i>Settings</button></nav>
-<div class="sidebar-bottom"><div><span class="status-dot"></span> Frontend preview</div><small>Backend connection will be added in a later step.</small></div>
-</aside>
-<main class="main-area"><header class="topbar"><button class="mobile-menu" id="mobileMenu">☰</button><div class="breadcrumb">Customer Service <b>/</b> <strong id="breadcrumbPage">Dashboard</strong></div><div class="topbar-right"><span id="todayLabel"></span><div class="user-avatar">CS</div></div></header>
-<section class="page-content" id="pageContent">
-<div class="page-heading"><div><p class="eyebrow">DEPARTMENT OVERVIEW</p><h1>Dashboard</h1><p class="muted">Welcome to the Customer Service Department Operations System.</p></div><span class="preview-chip"><span class="status-dot"></span> Preview mode</span></div>
-<div class="stat-grid">
-<article class="stat-card"><div class="stat-top">Total Complaints <span class="stat-icon blue">▤</span></div><strong>—</strong><small>Awaiting backend data</small></article>
-<article class="stat-card"><div class="stat-top">Inactive Accounts <span class="stat-icon amber">◷</span></div><strong>1,832</strong><small>Imported source report count</small></article>
-<article class="stat-card"><div class="stat-top">Sales Plan <span class="stat-icon green">◎</span></div><strong>—</strong><small>Targets will appear here</small></article>
-<article class="stat-card"><div class="stat-top">Pending Follow-ups <span class="stat-icon violet">↻</span></div><strong>—</strong><small>Awaiting callback records</small></article></div>
-<div class="dashboard-grid"><article class="panel"><div class="panel-heading"><div><h2>Department Activities</h2><p>Recent operational activity</p></div><span class="panel-tag">Coming soon</span></div><div class="empty-state"><div class="empty-icon">▤</div><strong>No activity to display yet</strong><p>Activity records will appear here when the backend is connected.</p></div></article>
-<article class="panel shortcuts-panel"><div class="panel-heading"><div><h2>Quick access</h2><p>Open a department module</p></div></div>
-<button class="shortcut" data-page="complaints"><span class="shortcut-icon blue">▤</span><span><strong>Customer Complaints</strong><small>Register and track complaints</small></span><b>›</b></button>
-<button class="shortcut" data-page="dormant"><span class="shortcut-icon amber">◷</span><span><strong>Dormant Accounts</strong><small>Monitor inactive customers</small></span><b>›</b></button>
-<button class="shortcut" data-page="sales"><span class="shortcut-icon green">◎</span><span><strong>Sales Plan</strong><small>Manage targets and activities</small></span><b>›</b></button></article></div>
-</section><footer class="footer">Customer Service Department Operations · Initial frontend build</footer></main></div></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Customer Service | Department Operations</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script defer src="assets/js/navigation.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard">
+        <span class="brand-mark">CS</span>
+        <span class="brand-copy"><strong>CUSTOMER SERVICE</strong><small>Department Operations</small></span>
+      </a>
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-page="dashboard"><i>▦</i>Dashboard</button>
+        <button class="nav-item" data-page="complaints"><i>▤</i>Customer Complaints</button>
+        <button class="nav-item" data-page="dormant"><i>◷</i>Dormant Accounts</button>
+        <button class="nav-item" data-page="sales"><i>◎</i>Sales Plan</button>
+        <button class="nav-item" data-page="reports"><i>▥</i>Reports</button>
+        <button class="nav-item" data-page="settings"><i>⚙</i>Settings</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div><span class="status-dot"></span> Frontend preview</div>
+        <small>Backend connection will be added in a later step.</small>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu">☰</button>
+        <div class="breadcrumb">Customer Service <b>/</b> <strong id="breadcrumbPage">Dashboard</strong></div>
+        <div class="topbar-right"><span id="todayLabel"></span><div class="user-avatar">CS</div></div>
+      </header>
+      <section class="page-content" id="pageContent">
+        <div class="stat-grid">
+          <article class="stat-card">
+            <div class="stat-top">Total Complaints <span class="stat-icon blue">▤</span></div>
+            <strong>—</strong><small>Awaiting backend data</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top">Inactive Accounts <span class="stat-icon amber">◷</span></div>
+            <strong>1,832</strong><small>Imported source report count</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top">Sales Plan <span class="stat-icon green">◎</span></div>
+            <strong>—</strong><small>Targets will appear here</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top">Pending Follow-ups <span class="stat-icon violet">↻</span></div>
+            <strong>—</strong><small>Awaiting callback records</small>
+          </article>
+        </div>
+
+        <div class="dashboard-grid">
+          <article class="panel">
+            <div class="panel-heading">
+              <div><h2>Department Activities</h2><p>Recent operational activity</p></div>
+              <span class="panel-tag">Coming soon</span>
+            </div>
+            <div class="empty-state">
+              <div class="empty-icon">▤</div>
+              <strong>No activity to display yet</strong>
+              <p>Activity records will appear here when the backend is connected.</p>
+            </div>
+          </article>
+
+          <article class="panel shortcuts-panel">
+            <div class="panel-heading">
+              <div><h2>Quick access</h2><p>Open a department module</p></div>
+            </div>
+            <button class="shortcut" data-page="complaints">
+              <span class="shortcut-icon blue">▤</span>
+              <span><strong>Customer Complaints</strong><small>Register and track complaints</small></span><b>›</b>
+            </button>
+            <button class="shortcut" data-page="dormant">
+              <span class="shortcut-icon amber">◷</span>
+              <span><strong>Dormant Accounts</strong><small>Monitor inactive customers</small></span><b>›</b>
+            </button>
+            <button class="shortcut" data-page="sales">
+              <span class="shortcut-icon green">◎</span>
+              <span><strong>Sales Plan</strong><small>Manage targets and activities</small></span><b>›</b>
+            </button>
+          </article>
+        </div>
+      </section>
+      <footer class="footer">Customer Service Department Operations · Initial frontend build</footer>
+    </main>
+  </div>
+</body>
+</html>
